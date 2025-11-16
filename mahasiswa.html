@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR SAMA PERSIS DARI INDEX -->
+    <aside class="sidebar">
+        <h2 class="logo">Royal Dashboard</h2>
+
+       <nav class="menu">
+            <a href="index.html">Home</a>
+            <a class="active" href="mahasiswa.html">Mahasiswa</a>
+            <a href="kelas.html">Kelas</a>
+            <a href="aktifitas.html">Aktifitas</a>
+        </nav>
+
+        <footer class="sidebar-footer">
+            <a href="#">Settings</a>
+            <a href="#">Sign Out</a>
+        </footer>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="content">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <input type="text" placeholder="Cari data mahasiswa...">
+
+            <div class="profile-box">
+                <div class="profile-text">
+                    <strong>M. RIFQI ANANDA MZ</strong><br>
+                    <span>Kelas SI-3N</span>
+                </div>
+
+                <img src="image2.jpg" class="profile-img">
+            </div>
+
+        </header>
+
+        <section class="welcome">
+            <h2>Data Mahasiswa</h2>
+            <p>Daftar seluruh mahasiswa yang terdaftar dalam sistem.</p>
+        </section>
+
+        <!-- TABLE MAHASISWA -->
+        <section class="card" style="margin-top:20px;">
+            <h3>Daftar Mahasiswa</h3>
+
+            <table class="table-mahasiswa">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Mahasiswa</th>
+                        <th>NIM</th>
+                        <th>Kelas</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Rifqi Ananda</td>
+                        <td>21010101</td>
+                        <td>SI-3N</td>
+                        <td>Aktif</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Dewi Lestari</td>
+                        <td>21010102</td>
+                        <td>SI-3N</td>
+                        <td>Aktif</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Rahmat Hidayat</td>
+                        <td>21010103</td>
+                        <td>SI-3N</td>
+                        <td>Cuti</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Siti Aisyah</td>
+                        <td>21010104</td>
+                        <td>SI-3N</td>
+                        <td>Aktif</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
